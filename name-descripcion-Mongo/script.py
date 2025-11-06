@@ -2,7 +2,7 @@ import os
 from pymongo import MongoClient
 
 # ======== Config =========
-MONGODB_URI = os.environ.get("MONGODB_URI", "mongodb+srv://Administrador-Sage:WGFfIYF5nsjwr6eA@cluster0.4ov6uz4.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0")
+MONGODB_URI = os.environ.get("MONGODB_URI", "aqui_va_tu_uri")
 MONGODB_DB = os.environ.get("MONGODB_DB", "ecommerce")
 
 client = MongoClient(MONGODB_URI)

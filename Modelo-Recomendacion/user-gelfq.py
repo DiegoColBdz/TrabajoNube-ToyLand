@@ -10,7 +10,7 @@ import random
 from bson import ObjectId
 
 # ========== CONFIGURACIÓN ==========
-MONGODB_URI = "mongodb+srv://Administrador-Sage:WGFfIYF5nsjwr6eA@cluster0.4ov6uz4.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0"  # Reemplaza con tu URI
+MONGODB_URI = "aqui_va_tu_uri"  # Reemplaza con tu URI
 MONGODB_DB = "ecommerce"
 
 client = MongoClient(MONGODB_URI)
